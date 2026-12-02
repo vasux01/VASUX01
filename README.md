@@ -7,9 +7,7 @@
 
 <!-- Animated Mission Telemetry Text -->
 <div align="center">
-  <a href="https://github.com/vasux01">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=19&duration=3000&pause=1000&color=A855F7¢er=true&vCenter=true&width=760&lines=SIGNAL+LOCKED+%3A%3A+BENGALURU%2C+INDIA;BUILDING+AI%2FML+SYSTEMS+%26+LOCAL+LLMs;OPEN+SOURCE+CONTRIBUTOR+(JSON+SCHEMA);QUANT+ALPHA+MODELING+%40+WORLDQUANT+BRAIN;HACKATHON+BUILDER+%40+TEAM+RASMALAI+OVERFLOW" alt="Typing Telemetry" />
-  </a>
+  <img src="./telemetry.svg" alt="Typing Telemetry" width="100%" />
 </div>
 
 ---
