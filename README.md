@@ -27,3 +27,10 @@ focus_areas:
   - "Open-source engineering & automated UI/component testing"
   - "Quantitative finance & FastExpression equity Alpha modeling"
   - "Rapid prototyping at national & college hackathons"
+---
+
+### 🐉 Cosmic Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/vasux01/vasux01/output/github-space-snake.svg" alt="Space-themed GitHub contribution snake" width="100%" />
+</div>
