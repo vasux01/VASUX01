@@ -34,7 +34,7 @@ focus_areas:
 ### 🐉 Cosmic Snake
 
 <div align="center">
-  <img src="[https://raw.githubusercontent.com/vasux01/vasux01/output/github-space-snake.svg](https://raw.githubusercontent.com/vasux01/vasux01/output/github-space-snake.svg)" alt="Space-themed GitHub contribution snake" width="100%" />
+  <img src="[https://raw.githubusercontent.com/vasux01/VASUX01/output/github-space-snake.svg](https://raw.githubusercontent.com/vasux01/VASUX01/output/github-space-snake.svg)" alt="Space-themed GitHub contribution snake" width="100%" />
 </div>
 
 ---
