@@ -39,6 +39,16 @@ focus_areas:
 
 ### 🛸 Active Missions & Projects
 
-| Mission | Role & Impact | Tech Stack |
-| :--- | :--- | :--- |
-| **[RepoPhantom](
+<div align="center">
+  <img src="./missions-grid.svg" alt="Active Missions Dashboard" width="100%" />
+</div>
+
+<div align="center">
+  <br/>
+  <a href="https://github.com/vasux01/Onboard-CLI">
+    <img src="https://img.shields.io/badge/Launch-RepoPhantom-38BDF8?style=for-the-badge&logo=github&logoColor=0D1117" alt="RepoPhantom Repo" />
+  </a>
+  <a href="https://github.com/json-schema-org/website">
+    <img src="https://img.shields.io/badge/View-JSON%20Schema%20OSS-A855F7?style=for-the-badge&logo=json&logoColor=FFFFFF" alt="JSON Schema Repo" />
+  </a>
+</div>
